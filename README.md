@@ -1,6 +1,3 @@
-
-
-
-
+python data types
 
     
